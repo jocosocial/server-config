@@ -11,4 +11,5 @@
   gem:
     name: jazzy
     state: present
+    user_install: false  # default true installs under /root, invisible to other users
   become: yes

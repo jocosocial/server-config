@@ -7,3 +7,5 @@ case ":$PATH:" in
   *":$SWIFTLY_BIN_DIR:"*) ;;
   *) export PATH="$SWIFTLY_BIN_DIR:$PATH" ;;
 esac
+# SourceKitten (scripts/generatedocs.sh) needs this to find libsourcekitdInProc.so
+export LINUX_SOURCEKIT_LIB_PATH="{{ swiftly_toolchains_dir }}/{{ swift_version }}/usr/lib"
